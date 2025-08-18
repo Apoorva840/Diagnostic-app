@@ -1,0 +1,55 @@
+/* Ensure html, body, and root take full height */
+html, body, #root {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+/* App container */
+.app-root {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Main content area */
+.content {
+  flex: 1;
+  display: block;
+  padding-bottom: 60px; /* space so footer doesn't overlap content */
+}
+
+/* Sidebar styling (optional) */
+.sidebar {
+  width: 240px;
+}
+
+/* Tables look neat on light backgrounds */
+.table {
+  background-color: #fff;
+}
+
+/* Navbar link cursor */
+.nav-link {
+  cursor: pointer;
+}
+
+/* Footer fixed at bottom */
+footer {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  background-color: #1e1e1e;
+  color: #fff;
+  text-align: center;
+  padding: 10px 0;
+  z-index: 1000;
+}
+
+/* Hide sidebar on small screens */
+@media (max-width: 767.98px) {
+  .sidebar {
+    display: none;
+  }
+}
